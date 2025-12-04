@@ -1,0 +1,11 @@
+#chooseReciter {
+    display: block;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+img.rounded-circle {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
